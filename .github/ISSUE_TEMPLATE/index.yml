@@ -1,0 +1,29 @@
+# List available issue templates
+
+# See https://docs.github.com/en/repositories/managing-your-repository-settings/adding-an-issue-to-your-repository#configuring-the-default-issue-type
+
+title: "Why are you filing this issue?"
+description: "Please fill out the form to help us understand the issue"
+labels: ["triage"]
+
+# Choose the type of issue you're filing
+project_boards:
+  - name: "Triage"
+    from_diagram: false
+
+question:
+  - name: "Issue Type"
+    sort: 1
+    description: "What kind of issue are you filing?"
+    required: true
+    answer:
+      - choice: "Bug Report"
+        value: "bug"
+      - choice: "Feature Request"
+        value: "feature_request"
+      - choice: "Refactor"
+        value: "refactor"
+      - choice: "Documentation"
+        value: "documentation"
+      - choice: "Wayfinder Map"
+        value: "wayfinder"
