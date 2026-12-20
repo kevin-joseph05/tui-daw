@@ -27,7 +27,15 @@ GitHub shares one number space across issues and PRs, so a bare `#42` may be eit
 
 ## When a skill says "publish to the issue tracker"
 
-Create a GitHub issue.
+Create a GitHub issue. Typical issue categories for this TUI DAW repo include:
+
+- **Feature request** — New UI component, track parameter, or algorithm
+- **Bug report** — Crash, glitch, or unexpected behavior
+- **Refactor** — Cleanup or restructuring of existing code
+- **Documentation** — Updates to `CONTEXT.md`, ADRs, or user docs
+- **Wayfinder map** — Linked to `/wayfinder` map for decision tracking
+
+When creating an issue, include a clear title, relevant context (which part of the signal chain), and any reproduction steps for bugs.
 
 ## When a skill says "fetch the relevant ticket"
 
